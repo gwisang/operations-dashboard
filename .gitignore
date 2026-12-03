@@ -1,0 +1,5 @@
+*.sqlite
+*.sqlite-*
+operation-data.json
+Realcoco-Overview.html
+__pycache__/
